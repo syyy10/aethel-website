@@ -20,3 +20,5 @@ Longer-term ideas include Raspberry Pi and 32-bit editions. These would require 
 Finit, BusyBox Init, S6, 66, Sysvinit, OpenRC, and dinit are also being considered as future init options alongside runit. Supporting them would require corresponding changes to ASMT.
 
 These are future possibilities, not release commitments. Aethel Linux remains an early-stage project.
+
+https://syyy10.github.io/aethel-website/
